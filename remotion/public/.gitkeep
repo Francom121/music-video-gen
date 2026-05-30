@@ -1,0 +1,2 @@
+# Drop your source videos / images / audio here.
+# Reference them in a composition with staticFile("filename.mp4").

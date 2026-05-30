@@ -1,0 +1,11 @@
+node_modules/
+out/
+.remotion/
+
+# Source/render media is large — keep it out of git by default.
+# Drop your videos in public/ ; comment the next line if you DO want to commit them.
+public/*.mp4
+public/*.mov
+public/*.webm
+public/*.wav
+public/*.mp3
